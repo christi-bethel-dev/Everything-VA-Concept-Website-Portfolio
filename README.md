@@ -7,8 +7,9 @@ The Everything VA Concept website is the official online platform for Everything
 
 The website provides visitors with information about the organisation, its courses, Virtual Assistant training, AI and Automation programmes, and internship opportunities.
 
-##Live Website URL
-https://everythingvaconcept.com
+## Live Website URL
+
+htpps://www.everythingvaconcept.com
 
 ## Website Features
 
