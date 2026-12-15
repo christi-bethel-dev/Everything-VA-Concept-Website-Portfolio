@@ -9,7 +9,7 @@ The website provides visitors with information about the organisation, its cours
 
 ## Live Website URL
 
-htpps://www.everythingvaconcept.com
+https://www.everythingvaconcept.com
 
 ## Website Features
 
